@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+- One page (`src/routes/index.tsx`) made of section components in `src/components/site/`; sections are reached by hash anchors. Why: the owner asked for one simple, understandable site.
+- Product list and its filter logic live in `src/data/products.ts`; business contact details in `src/data/business.ts`. Why: content is edited in one place, never inside components.
+- Product photos are CDN pointers in `src/assets/products/*.asset.json`, cropped from the catalogue PDF. Why: keeps binaries out of the repository.
+- Catalogue category and search text are URL search params on `/`. Why: filtered views can be shared and survive reload.
