@@ -22,6 +22,35 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Extract product images and fix URLs
+        run: |
+          unzip -o Puspa_Sports_Product_Images.zip -d .
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          folder = Path("src/assets/products")
+          manifests = list(folder.glob("*.asset.json"))
+
+          if len(manifests) != 42:
+              raise SystemExit(f"Expected 42 images, found {len(manifests)}")
+
+          for manifest in manifests:
+              data = json.loads(manifest.read_text())
+              filename = data["original_filename"]
+              image = Path("public/products") / filename
+
+              if not image.is_file():
+                  raise SystemExit(f"Missing image: {image}")
+
+              data["url"] = (
+                  "/puspa-kolkata-sportswear/products/" + filename
+              )
+              manifest.write_text(json.dumps(data, indent=2) + "\n")
+
+          print("All 42 product images prepared.")
+          PY
+
       - name: Install Bun
         uses: oven-sh/setup-bun@v2
 
