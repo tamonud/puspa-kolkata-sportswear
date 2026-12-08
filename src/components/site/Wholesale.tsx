@@ -1,7 +1,7 @@
-import { Boxes, Handshake, PackageSearch, Phone } from "lucide-react";
+import { Boxes, Handshake, MessageCircle, PackageSearch, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, whatsappLink } from "@/data/business";
 
 const ENQUIRY_TOPICS = [
   {
@@ -54,12 +54,24 @@ export function Wholesale() {
         </div>
 
         <div className="mt-12 flex flex-col items-center gap-3 text-center">
-          <Button asChild variant="gold" size="xl">
-            <a href={BUSINESS.phoneHref}>
-              <Phone />
-              Call for Wholesale Enquiry
-            </a>
-          </Button>
+          <div className="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
+            <Button asChild variant="gold" size="xl">
+              <a href={BUSINESS.phoneHref}>
+                <Phone />
+                Call for Wholesale Enquiry
+              </a>
+            </Button>
+            <Button asChild variant="outlineGold" size="xl">
+              <a
+                href={whatsappLink("Hello PUSPA SPORTS, I have a wholesale enquiry.")}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle />
+                WhatsApp Us
+              </a>
+            </Button>
+          </div>
           <p className="text-sm text-primary-foreground/70">
             {BUSINESS.phoneDisplay} · Ask for {BUSINESS.owner}
           </p>

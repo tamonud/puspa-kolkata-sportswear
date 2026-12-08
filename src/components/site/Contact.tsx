@@ -1,7 +1,7 @@
-import { MapPin, Navigation, Phone, User } from "lucide-react";
+import { MapPin, MessageCircle, Navigation, Phone, User } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, whatsappLink } from "@/data/business";
 import { SectionHeading } from "./SectionHeading";
 
 export function Contact() {
@@ -13,7 +13,7 @@ export function Contact() {
       <SectionHeading
         eyebrow="Contact"
         title="Call Us for a Quote"
-        description="Note the model number of the product you like and call us to request a quote."
+        description="Note the model number of the product you like, then call or WhatsApp us to request a quote."
       />
 
       <div className="mx-auto mt-12 max-w-2xl rounded-xl border border-gold/50 bg-card p-8 text-center shadow-showcase sm:p-12">
@@ -48,11 +48,23 @@ export function Contact() {
           </div>
         </dl>
 
-        <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+        <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">
           <Button asChild variant="gold" size="xl">
             <a href={BUSINESS.phoneHref}>
               <Phone />
               Call Now
+            </a>
+          </Button>
+          <Button asChild size="xl">
+            <a
+              href={whatsappLink(
+                "Hello PUSPA SPORTS, I would like to enquire about your trophies.",
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle />
+              WhatsApp
             </a>
           </Button>
           <Button asChild variant="outline" size="xl" className="border-primary text-primary">

@@ -1,10 +1,10 @@
-import { Phone } from "lucide-react";
+import { MessageCircle, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, whatsappLink } from "@/data/business";
 import type { Product } from "@/data/products";
 
-// One catalogue product: photo, exact model number, category and a call button.
+// One catalogue product: photo, exact model number, category, a call button and a WhatsApp button.
 export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-showcase">
@@ -28,6 +28,19 @@ export function ProductCard({ product }: { product: Product }) {
           <a href={BUSINESS.phoneHref} aria-label={`Call to enquire about ${product.model}`}>
             <Phone />
             Call to Enquire
+          </a>
+        </Button>
+        <Button asChild variant="outline" className="mt-2 w-full">
+          <a
+            href={whatsappLink(
+              `Hello PUSPA SPORTS, I would like to enquire about model ${product.model}.`,
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`WhatsApp to enquire about ${product.model}`}
+          >
+            <MessageCircle />
+            WhatsApp
           </a>
         </Button>
       </div>

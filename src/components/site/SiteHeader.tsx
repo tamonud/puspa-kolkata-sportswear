@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, MessageCircle, Phone, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { BUSINESS } from "@/data/business";
+import { BUSINESS, whatsappLink } from "@/data/business";
 import { BrandMark } from "./BrandMark";
 
 const NAV_LINKS = [
@@ -95,6 +95,18 @@ export function SiteHeader() {
             <a href={BUSINESS.phoneHref}>
               <Phone />
               Call {BUSINESS.phoneDisplay}
+            </a>
+          </Button>
+          <Button asChild variant="outlineGold" size="xl" className="mt-3 w-full">
+            <a
+              href={whatsappLink(
+                "Hello PUSPA SPORTS, I would like to enquire about your trophies.",
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle />
+              WhatsApp
             </a>
           </Button>
         </nav>
