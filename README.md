@@ -1,26 +1,46 @@
-# Puspa Kolkata Sportswear
+# PUSPA SPORTS KOLKATA
 
-Implement exactly the screenshot and nothing else
+### Trophy Dealerships & Wholesale
 
-This project was built with [Lovable](https://lovable.dev).
+A professional website showcasing trophies, championship cups, figurines, medals and sports awards.
 
-**Live app**: https://puspa-kolkata-sportswear.lovable.app
+## Business Information
 
-## Build with Lovable
+- **Business Name:** PUSPA SPORTS KOLKATA
+- **Owner:** Manas Chakraborty
+- **Business Category:** Trophy Dealerships & Wholesale
+- **Location:** Kolkata, West Bengal, India
+- **Contact:** +91 98747 77263
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9e1eddad-2aa9-4035-acbc-cb26c33aa17f).
+## Website Features
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- Responsive homepage and navigation
+- Product catalogue with model numbers
+- Interactive product category filters
+- Product model search
+- Trophy and award gallery
+- Wholesale enquiry section
+- WhatsApp and call enquiry buttons
+- Google Maps directions
 
-## Development
+## Technologies Used
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- React
+- TypeScript
+- HTML
+- CSS
+- JavaScript
+- Vite
+- GitHub
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Project Objective
+
+To develop a responsive business website that showcases the products of PUSPA SPORTS KOLKATA and makes it easier for customers and wholesale buyers to explore products and contact the business.
+
+## Hosting
+
+GitHub Pages deployment configuration in progress.
+
+## Source Code
+
+This repository contains the source code and project files for the PUSPA SPORTS KOLKATA website.
